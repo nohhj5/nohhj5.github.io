@@ -41,9 +41,9 @@ if (categoryPosts) {
         post => post.category === category
     );
 
-    filteredPosts.sort((a, b) => b.date.localeCompare(a.data));
+    filteredPosts.sort((a, b) => b.date.localeCompare(a.date));
 
-    for (const post of filterPosts) {
+    for (const post of filteredPosts) {
         const li = document.createElement("li");
         const a = document.createElement("a");
 
