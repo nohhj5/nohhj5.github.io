@@ -19,6 +19,13 @@ const posts = [
     category: "블로그/기술문서/리서치",
     file: "2026-12-04-ids-ips.html"
     }
+
+    {
+    title: "[4] fuzzing과 fuzzer",
+    date: "2026-12-22",
+    category: "블로그/기술문서/리서치",
+    file: "2026-12-22-fuzzing.html"
+    }
 ];
 
 
