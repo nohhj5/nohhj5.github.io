@@ -32,9 +32,8 @@ const posts = [
 const recentPosts = document.getElementById("recent-posts");
 
 if (recentPosts) {
-    posts.sort((a,b) => b.date.localeCompare(a.date));
 
-    for (const post of posts) {
+    for (const post of [...posts].reverse()) {
         const li = document.createElement("li");
         const a = document.createElement("a");
 
