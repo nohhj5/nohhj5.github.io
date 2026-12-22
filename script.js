@@ -28,9 +28,11 @@ const posts = [
     }
 ];
 
+
 const recentPosts = document.getElementById("recent-posts");
 
 if (recentPosts) {
+
     for (const post of [...posts].reverse()) {
         const li = document.createElement("li");
         const a = document.createElement("a");
@@ -51,7 +53,7 @@ if (categoryPosts) {
     const filteredPosts = posts.filter (
         post => post.category === category
     );
-    
+
     for (const post of filteredPosts) {
         const li = document.createElement("li");
         const a = document.createElement("a");
