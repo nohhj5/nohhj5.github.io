@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <title> [4] fuzzing과 fuzzer </title>
+    <link rel="stylesheet" href="../style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <header>
+        <h1> 블로그/기술문서/리서치 / </h1>
+        <a href="../categories/category04.html"> ← Back </a>
+    </header>
+
+    <section>
+        <h2> [4] fuzzing과 fuzzer </h2>
+
+<h3> 1. fuzzing의 개념과 유형 </h3>
+<p> 퍼징(fuzzing)이란 소프트웨어의 오류나 보안 취약점을 발견하기 위해 무작위로 생성하거나 변형한 데이터, 비정상적인 데이터를 자동으로 반복해 입력하고 소프트웨어의 동작을 관찰하는 테스트 기법이다. </p>
+
+<h3> 2. fuzzer의 유형과 차이점 </h3>
+<p> 퍼저(fuzzer)란 퍼징 테스트를 자동으로 수행하는 도구를 말한다. 퍼저는 테스트 데이터 생성 방법에 따라 기존 데이터를 변형시켜 테스트 데이터를 만드는 변이 기반 퍼저(Mutation-based Fuzzer)와 입력 모델을 기반으로 테스트 데이터를 새로 만드는 생성 기반 퍼저(Generation-based Fuzzer)로 나뉜다. </p>
+<p> 다음으로 소프트웨어 내부 정보 활용도에 따라 내부 구조와 실행 경로를 분석하는 화이트 박스 퍼저(White-box Fuzzer), 코드 커버리지 등 제한적인 내부 정보를 활용하는 그레이박스 퍼저(Gray-box Fuzzer), 내부 정보를 활용하지 않는 블랙박스 퍼저(Black-box Fuzzer)로 나뉜다. </p>
+
+<h3> 3. 출처 </h3>
+<p> 한국정보통신기술협회, “정보통신용어사전”, 
+https://terms.tta.or.kr/dictionary/dictionaryView.do?word_seq=166862-4 (2026.12.22.) </p>
+<p> NIST, “Computer Security Resouce Center, 
+https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8397.pdf (3.4) (2026.12.22.) </p>
+    </section>
+</body>
+
+</html>
