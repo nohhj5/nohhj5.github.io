@@ -28,11 +28,9 @@ const posts = [
     }
 ];
 
-
 const recentPosts = document.getElementById("recent-posts");
 
 if (recentPosts) {
-
     for (const post of [...posts].reverse()) {
         const li = document.createElement("li");
         const a = document.createElement("a");
